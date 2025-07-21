@@ -38,7 +38,7 @@ export default function ContactPage() {
     {
       icon: Phone,
       title: "Téléphone",
-      details: "+33 1 23 45 67 89",
+      details: "+212 678 456 289",
       description: "Lun-Dim: 6h00 - 22h00",
     },
     {

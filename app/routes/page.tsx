@@ -31,7 +31,7 @@ export default function RoutesPage() {
       departTimes: ["06:30", "09:15", "12:00", "15:30", "18:45", "21:30"],
       distance: "462 km",
       company: "BusExpress Premium",
-      image: "/placeholder.svg?height=200&width=300&text=Paris-Lyon",
+      image: "/paris.webp?height=200&width=300",
     },
     {
       id: "RT002",
@@ -50,7 +50,7 @@ export default function RoutesPage() {
       departTimes: ["07:00", "09:30", "11:45", "14:15", "16:30", "18:45", "20:15", "22:00"],
       distance: "204 km",
       company: "BusExpress Côte d'Azur",
-      image: "/placeholder.svg?height=200&width=300&text=Marseille-Nice",
+      image: "/Marseille.webp?height=200&width=300",
     },
     {
       id: "RT003",
@@ -69,7 +69,7 @@ export default function RoutesPage() {
       departTimes: ["08:00", "11:30", "14:45", "17:30", "20:15"],
       distance: "253 km",
       company: "BusExpress Sud-Ouest",
-      image: "/placeholder.svg?height=200&width=300&text=Toulouse-Bordeaux",
+      image: "/Toulouse.webp?height=200&width=300",
     },
     {
       id: "RT004",
@@ -88,7 +88,7 @@ export default function RoutesPage() {
       departTimes: ["06:00", "08:00", "10:00", "12:00", "14:00", "16:00", "18:00", "20:00", "22:00", "23:30"],
       distance: "114 km",
       company: "BusExpress International",
-      image: "/placeholder.svg?height=200&width=300&text=Lille-Bruxelles",
+      image: "/Lille.webp?height=200&width=300",
     },
     {
       id: "RT005",
@@ -221,7 +221,11 @@ export default function RoutesPage() {
 
                 {/* Category Filter */}
                 <div className="md:w-64">
+                  <label htmlFor="category-select" className="block mb-2 text-sm font-medium text-gray-700">
+                    Catégorie de route
+                  </label>
                   <select
+                    id="category-select"
                     value={selectedCategory}
                     onChange={(e) => setSelectedCategory(e.target.value)}
                     className="w-full h-12 px-3 border border-gray-200 rounded-lg focus:border-emerald-500 focus:ring-emerald-500"

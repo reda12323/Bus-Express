@@ -284,7 +284,7 @@ export default function BookingConfirmationPage() {
                     </Link>
                     <div className="flex items-center text-gray-600 text-sm">
                       <Phone className="h-4 w-4 mr-2" />
-                      <span>+33 1 23 45 67 89</span>
+                      <span>+212 678 456 289</span>
                     </div>
                   </div>
 

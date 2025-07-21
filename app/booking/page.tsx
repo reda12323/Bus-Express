@@ -575,7 +575,7 @@ function BookingContent() {
                             phone: e.target.value,
                           }))
                         }
-                        placeholder="+33 1 23 45 67 89"
+                        placeholder="+212 678 456 289"
                       />
                     </div>
                   </div>

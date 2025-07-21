@@ -248,6 +248,7 @@ export default function SchedulesPage() {
                 <Label htmlFor="route">Route</Label>
                 <select
                   id="route"
+                  title="Sélectionner une route"
                   className="w-full h-10 px-3 rounded-md border border-input bg-background text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                   value={selectedRoute}
                   onChange={(e) => setSelectedRoute(e.target.value)}
@@ -264,6 +265,7 @@ export default function SchedulesPage() {
                 <Label htmlFor="date">Date</Label>
                 <select
                   id="date"
+                  title="Sélectionner une date"
                   className="w-full h-10 px-3 rounded-md border border-input bg-background text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                   value={selectedDate}
                   onChange={(e) => setSelectedDate(e.target.value)}

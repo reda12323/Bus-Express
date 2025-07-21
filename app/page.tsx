@@ -115,7 +115,7 @@ export default function HomePage() {
       to: "Bruxelles",
       price: "32€",
       duration: "3h45",
-      image: "/placeholder.svg?height=200&width=400&text=Paris-Bruxelles",
+      image: "/Bruxelles.webp?height=200&width=400",
       popular: true,
     },
     {
@@ -123,7 +123,7 @@ export default function HomePage() {
       to: "Genève",
       price: "28€",
       duration: "2h30",
-      image: "/placeholder.svg?height=200&width=400&text=Lyon-Geneve",
+      image: "/Lyon.webp?height=200&width=400",
       popular: true,
     },
     {
@@ -621,7 +621,7 @@ export default function HomePage() {
               <div className="flex space-x-4">
                 <div className="flex items-center text-gray-400">
                   <Phone className="h-4 w-4 mr-2" />
-                  <span className="text-sm">+33 1 23 45 67 89</span>
+                  <span className="text-sm">+212 678 456 289</span>
                 </div>
               </div>
               <div className="flex items-center text-gray-400 mt-2">

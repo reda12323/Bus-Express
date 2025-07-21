@@ -89,7 +89,7 @@ export default function BusDetailsPage() {
             departTimes: ["06:30", "09:15", "12:00", "15:30", "18:45", "21:30"],
             distance: "462 km",
             company: "BusGo Premium",
-            image: "/placeholder.svg?height=400&width=600&text=Bus+Premium+Paris-Lyon",
+            image: "/paris.webp?height=400&width=600",
             busNumber: "BG-001",
             driver: "Jean Dupont",
             model: "Mercedes Tourismo",

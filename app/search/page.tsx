@@ -64,7 +64,7 @@ function SearchContent() {
             departTimes: ["06:30", "09:15", "12:00", "15:30", "18:45", "21:30"],
             distance: "462 km",
             company: "BusExpress Premium",
-            image: "/placeholder.svg?height=200&width=300&text=Bus+Premium",
+            image: "/paris.webp?height=200&width=300",
           },
           {
             id: "RT002",
@@ -199,8 +199,10 @@ function SearchContent() {
 
                 <div className="space-y-6">
                   <div>
-                    <Label className="text-sm font-medium text-gray-700 mb-3 block">Trier par</Label>
+                    <Label htmlFor="sortBy" className="text-sm font-medium text-gray-700 mb-3 block">Trier par</Label>
                     <select
+                      id="sortBy"
+                      aria-label="Trier par"
                       value={sortBy}
                       onChange={(e) => setSortBy(e.target.value)}
                       className="w-full p-2 border border-gray-200 rounded-lg focus:border-emerald-500 focus:ring-emerald-500"
